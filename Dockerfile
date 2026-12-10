@@ -6,6 +6,7 @@ RUN npm install
 
 COPY tsconfig.json ./
 COPY src ./src
+RUN npm i --save-dev @types/ngeohash 
 RUN npm run build
 
 FROM node:22-alpine AS runtime
