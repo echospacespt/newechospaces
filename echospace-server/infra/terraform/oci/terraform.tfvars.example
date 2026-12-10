@@ -1,7 +1,0 @@
-compartment_ocid    = "ocid1.compartment.oc1..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-region              = "eu-frankfurt-1"
-availability_domain = "XXXX:EU-FRANKFURT-1-AD-1"
-ubuntu_image_ocid   = "ocid1.image.oc1.eu-frankfurt-1.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-ssh_public_key_path = "~/.ssh/id_ed25519.pub"
-repo_url            = "https://github.com/SUA-ORG/echospace-server.git"
-domain              = "api.echospace.app"
